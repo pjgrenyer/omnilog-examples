@@ -100,7 +100,7 @@ data "archive_file" "docgen_bootstrap" {
 resource "aws_lambda_function" "docgen" {
   function_name    = var.project
   role             = aws_iam_role.docgen.arn
-  runtime          = "nodejs22.x"
+  runtime          = "nodejs24.x"
   handler          = "index.handler"
   filename         = data.archive_file.docgen_bootstrap.output_path
   source_code_hash = data.archive_file.docgen_bootstrap.output_base64sha256

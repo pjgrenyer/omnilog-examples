@@ -26,7 +26,7 @@ await build({
   bundle: true,
   platform: "node",
   format: "cjs",
-  target: "node22",
+  target: "node24",
   outfile: "dist/index.js",
   external: ["@aws-sdk/client-s3"],
 });
